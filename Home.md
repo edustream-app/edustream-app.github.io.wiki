@@ -1,1 +1,1 @@
-Welcome to the edustream-app.github.io wiki!
+Bienvenue sur le wiki edustream-app.github.io !
